@@ -1,0 +1,66 @@
+# CREDIT CARD TRANSACTION AND FRAUD PATTERN ANALYSIS
+
+**HCL Training Project**
+
+## 1. Introduction
+Credit card fraud is a major problem in digital financial transactions. This project analyzes transaction data and identifies suspicious patterns using Python, SQL and Power BI.
+
+## 2. Objectives
+- Analyze credit card transaction data.
+- Identify normal and fraudulent transactions.
+- Develop three or more fraud detection rules.
+- Evaluate detection performance using precision and recall.
+- Visualize transaction patterns using Power BI.
+
+## 3. Dataset Description
+- Total Transactions: 284,807
+- Normal Transactions: 284,315
+- Fraudulent Transactions: 492
+- Total Features: 31
+- Target Column: Class
+
+Class 0 represents normal transactions and Class 1 represents fraudulent transactions.
+
+## 4. Tools and Technologies
+- Python
+- Pandas and NumPy
+- Matplotlib and Seaborn
+- Scikit-learn
+- Oracle SQL
+- Power BI Desktop
+
+## 5. Methodology
+1. Dataset collection and exploration.
+2. Data cleaning and preprocessing.
+3. Exploratory data analysis.
+4. Fraud detection using rule-based techniques.
+5. Performance evaluation.
+6. Dashboard development.
+
+## 6. Fraud Detection Rules
+- Rule 1: Extremely high transaction amount.
+- Rule 2: Unusual V14 values.
+- Rule 3: Unusual V10 values.
+- Combined rules: OR, AND and two-out-of-three conditions.
+
+## 7. Results
+The Rule 2 AND Rule 3 combination achieved precision of 0.7232 and recall of 0.7805 in the exploratory evaluation.
+
+The OR combination achieved recall of 0.8537 and precision of 0.0789.
+
+These results are preliminary and require independent validation.
+
+## 8. Power BI Dashboard
+The dashboard contains:
+- Total transaction count.
+- Fraud transaction count.
+- Normal transaction count.
+- Fraud percentage.
+- Fraud versus normal transaction analysis.
+- Transaction amount comparison.
+
+## 9. SQL Analysis
+SQL scripts have been prepared for transaction table creation, transaction velocity analysis, duplicate detection and midnight edge-case testing. Execution is pending.
+
+## 10. Conclusion
+This project demonstrates how Python, SQL and Power BI can be used together to analyze credit card transactions and identify suspicious patterns. It provides an exploratory approach to fraud detection and data visualization.

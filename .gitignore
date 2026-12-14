@@ -1,0 +1,3 @@
+dataset/raw/creditcard.csv
+dataset/processed/creditcard_cleaned.csv
+results/fraud_detection_results.csv
