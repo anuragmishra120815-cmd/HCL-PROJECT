@@ -140,3 +140,23 @@ Run `01_create_table.sql` first, load the CSV into the table using Oracle SQL De
 Anurag Mishra
 
 GitHub: https://github.com/anuragmishra120815-cmd
+
+## Run the interactive dashboard
+
+The repository includes a Streamlit dashboard in `app.py`. Install the dependencies and start it locally:
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+Upload `creditcard.csv` in the dashboard sidebar. The raw dataset is intentionally not stored in this repository.
+
+### Deploy on Streamlit Community Cloud
+
+1. Sign in at https://share.streamlit.io/ using GitHub.
+2. Select **Create app** and choose repository `anuragmishra120815-cmd/HCL-PROJECT`.
+3. Select branch `main` and main file path `app.py`.
+4. Click **Deploy**.
+
+Streamlit Cloud installs dependencies from `requirements.txt`. The dashboard will prompt for the CSV after it starts.
