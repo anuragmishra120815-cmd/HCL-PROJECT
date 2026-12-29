@@ -42,6 +42,7 @@ HCL-PROJECT/
 │   └── 03_fraud_detection.py
 ├── results/
 │   └── charts/
+├── PROJECT_REPORT.md
 ├── Project_Report.docx.txt
 ├── requirements.txt
 └── README.md
